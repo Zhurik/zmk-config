@@ -92,7 +92,7 @@
     };
 };
 
-&charybdis_mini_layout{
+&zhurik_charybdis_mini_layout{
 
 	transform = <&default_transform>;
 
