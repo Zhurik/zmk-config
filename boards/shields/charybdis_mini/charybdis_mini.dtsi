@@ -62,7 +62,7 @@
 / {
     chosen {
         zmk,kscan = &kscan0;
-        zmk,physical-layout = &charybdis_mini_layout;
+        zmk,physical-layout = &zhurik_charybdis_mini_layout;
     };
 
     default_transform: keymap_transform_0 {
