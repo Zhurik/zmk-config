@@ -51,6 +51,7 @@
         , <&key_physical_attrs 100 100  500  425       0     0     0>
         , <&key_physical_attrs 100 100  725  425       0     0     0>
         , <&key_physical_attrs 100 100  825  425       0     0     0>
+        ;
     };
 };
 
