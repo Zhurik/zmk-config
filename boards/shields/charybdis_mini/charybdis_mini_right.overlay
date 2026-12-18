@@ -54,7 +54,7 @@
         compatible = "pixart,pmw3360";
         reg = <0>;
         spi-max-frequency = <2000000>;
-        cpi = <600>;
+        cpi = <1200>;
         rotate-90;
     };
 };
