@@ -59,6 +59,9 @@
     };
 };
 
-&trackball_split {
-    device = <&trackball>;
+/ {
+    trackball_listener {
+        compatible = "zmk,input-listener";
+        device = <&trackball>;
+    };
 };
