@@ -57,6 +57,7 @@
         cpi = <2400>;
         rotate-90;
         invert-x;
+        lift-height-3mm;
     };
 };
 
