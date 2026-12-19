@@ -18,19 +18,19 @@
 
         Base {
             bindings = <
-&kp ESCAPE  &kp Q  &kp W  &kp E         &kp R        &kp T               &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
-&kp TAB     &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
-&kp LCTRL   &kp Z  &kp X  &kp C         &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
-                          &kp LEFT_WIN  &lt 4 SPACE  &kp LEFT_SHIFT      &lt 2 ENTER  &mo 1
+&kp TAB         &kp Q  &kp W  &kp E         &kp R        &kp T               &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
+&kp LEFT_SHIFT  &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
+&kp LCTRL       &kp Z  &kp X  &kp C         &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
+                              &kp LEFT_WIN  &lt 4 SPACE  &kp LEFT_SHIFT      &lt 2 ENTER  &mo 1
             >;
         };
 
         Lower {
             bindings = <
-&kp GRAVE  &trans        &trans        &trans        &trans        &trans            &trans     &trans          &kp UP_ARROW    &trans           &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-&kp LSHFT  &kp NUMBER_5  &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &none             &trans     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans            &kp BACKSLASH
-&kp LCTRL  &kp NUMBER_9  &kp NUMBER_0  &kp MINUS     &kp EQUAL     &none             &trans     &trans          &trans          &trans           &trans            &trans
-                                       &kp LEFT_WIN  &kp SPACE     &kp LEFT_ALT      &kp ENTER  &trans
+&kp GRAVE  &trans  &trans  &trans        &trans     &trans            &kp ESCAPE  &trans          &kp UP_ARROW    &trans           &kp MINUS         &kp EQUAL
+&kp LSHFT  &trans  &trans  &trans        &trans     &trans            &trans      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&kp LCTRL  &trans  &trans  &trans        &trans     &trans            &trans      &trans          &trans          &trans           &trans            &kp BACKSLASH
+                           &kp LEFT_WIN  &kp SPACE  &kp LEFT_ALT      &kp ENTER   &trans
             >;
         };
 
@@ -54,10 +54,10 @@
 
         Scroll {
             bindings = <
-&none        &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2    &none            &bt BT_CLR      &bt BT_CLR  &none      &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &none
-&none        &none         &none           &msc SCRL_UP    &none            &none           &none       &none      &mkp MCLK     &none         &none         &none
-&bootloader  &none         &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &none           &none       &mkp LCLK  &none         &mkp RCLK     &none         &bootloader
-                                           &none           &mkp LCLK        &mkp RCLK       &mkp RCLK   &mkp LCLK
+&none        &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3     &bt BT_SEL 4      &bt BT_CLR       &none              &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &none
+&none        &none         &none           &msc SCRL_UP    &none            &none             &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &kp K_MUTE    &none         &none         &none
+&bootloader  &none         &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &none             &none            &mkp LCLK          &none         &mkp RCLK     &none         &bootloader
+                                           &none           &mkp LCLK        &mkp RCLK         &mkp RCLK        &mkp LCLK
             >;
         };
     };
