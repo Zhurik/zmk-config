@@ -13,16 +13,6 @@
 
 / {
     behaviors {
-        c_alt: c_alt {
-            compatible = "zmk,behavior-hold-tap";
-            label = "C_ALT";
-            #binding-cells = <2>;
-            bindings = <&kp &kp>;
-
-            tapping-term-ms = <200>;
-            flavor = "balanced";
-        };
-
         new_caps: new_caps {
             compatible = "zmk,behavior-tap-dance";
             label = "NEW_CAPS";
@@ -48,16 +38,16 @@
         Base {
             bindings = <
 &kp TAB         &kp Q  &kp W  &kp E         &kp R        &kp T               &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
-&new_caps LSHIFT CAPSLOCK  &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
-&kp LCTRL       &kp Z  &kp X  &c_alt C LALT         &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
-&kp LEFT_WIN  &lt 4 SPACE  &new_caps LSHIFT CAPSLOCK   &lt 2 ENTER  &mo 1
+&new_caps       &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
+&kp LCTRL       &kp Z  &kp X  &mt LALT C    &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
+&kp LEFT_WIN  &lt 4 SPACE  &new_caps          &lt 2 ENTER  &mo 1
             >;
         };
 
         Lower {
             bindings = <
 &kp GRAVE  &trans  &trans  &trans        &trans     &trans            &kp ESCAPE  &trans          &kp UP_ARROW    &trans           &kp MINUS         &kp EQUAL
-&new_caps LSHIFT CAPSLOCK  &trans  &trans  &trans        &trans     &trans            &trans      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&new_caps  &trans  &trans  &trans        &trans     &trans            &trans      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
 &kp LCTRL  &trans  &trans  &trans        &trans     &trans            &trans      &trans          &trans          &trans           &trans            &kp BACKSLASH
                            &kp LEFT_WIN  &kp SPACE  &kp LEFT_ALT      &kp ENTER   &trans
             >;
@@ -66,9 +56,9 @@
         Raise {
             bindings = <
 &kp LS(GRAVE)  &kp NUMBER_1  &kp NUMBER_2  &kp N3         &kp NUMBER_4   &kp N5              &kp NUMBER_6       &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BACKSPACE
-&new_caps LSHIFT CAPSLOCK  &kp LS(N5)    &kp LS(N6)    &kp LS(N7)     &kp LS(N8)     &none               &kp LS(BACKSLASH)  &none          &trans        &none         &none         &none
+&new_caps      &kp LS(N5)    &kp LS(N6)    &kp LS(N7)     &kp LS(N8)     &none               &kp LS(BACKSLASH)  &none          &trans        &none         &none         &none
 &kp LCTRL      &kp LS(N9)    &kp LS(N0)    &kp LS(MINUS)  &kp LS(EQUAL)  &none               &none              &kp LEFT       &kp DOWN      &kp RIGHT     &none         &none
-                                           &kp LEFT_WIN   &kp SPACE      &new_caps LSHIFT CAPSLOCK  &trans             &kp RIGHT_ALT
+                                           &kp LEFT_WIN   &kp SPACE      &new_caps            &trans             &kp RIGHT_ALT
             >;
         };
 
