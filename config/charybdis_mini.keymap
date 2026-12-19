@@ -11,6 +11,11 @@
     quick-tap-ms = <150>;
 };
 
+&mt {
+    tapping-term-ms = <250>;
+    flavor = "tap-preferred";
+};
+
 / {
     behaviors {
         new_caps: new_caps {
