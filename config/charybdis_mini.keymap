@@ -42,7 +42,7 @@
 
         Base {
             bindings = <
-&kp TAB         &kp Q  &kp W  &kp E         &kp R        &kp T               &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
+&kp TAB         &kp Q  &kp W  &kp E         &kp R        &lt 3 T             &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
 &new_caps       &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
 &kp LCTRL       &kp Z  &kp X  &mt LALT C    &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
 &kp LEFT_WIN  &lt 4 SPACE  &new_caps          &lt 2 ENTER  &mo 1
@@ -60,7 +60,7 @@
 
         Raise {
             bindings = <
-&kp LS(GRAVE)  &kp NUMBER_1  &kp NUMBER_2  &kp N3         &kp NUMBER_4   &kp N5              &kp NUMBER_6       &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BACKSPACE
+&kp LS(GRAVE)  &kp NUMBER_1  &kp NUMBER_2  &kp N3         &kp NUMBER_4   &lt 3 N5            &kp NUMBER_6       &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BACKSPACE
 &new_caps      &kp LS(N5)    &kp LS(N6)    &kp LS(N7)     &kp LS(N8)     &none               &kp LS(BACKSLASH)  &none          &trans        &none         &none         &none
 &kp LCTRL      &kp LS(N9)    &kp LS(N0)    &kp LS(MINUS)  &kp LS(EQUAL)  &none               &none              &kp LEFT       &kp DOWN      &kp RIGHT     &none         &none
                                            &kp LEFT_WIN   &kp SPACE      &new_caps            &trans             &kp RIGHT_ALT
@@ -69,7 +69,7 @@
 
         Mouse {
             bindings = <
-&none        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none      &bt BT_CLR      &bt BT_CLR      &none      &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &none
+&none        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none      &lt 3 T         &bt BT_CLR      &none      &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &none
 &none        &none         &none         &mkp MCLK     &none      &none           &none           &none      &mkp MCLK     &none         &none         &none
 &bootloader  &none         &mkp RCLK     &mo 4         &mkp LCLK  &none           &studio_unlock  &mkp LCLK  &mo 4         &mkp RCLK     &none         &bootloader
                                          &none         &mkp LCLK  &mkp RCLK       &mkp RCLK       &mkp LCLK
@@ -78,7 +78,7 @@
 
         Scroll {
             bindings = <
-&none        &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3     &bt BT_SEL 4      &bt BT_CLR       &out OUT_TOG       &studio_unlock  &none      &none  &none
+&none        &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3     &lt 3 T           &bt BT_CLR       &out OUT_TOG       &studio_unlock  &none      &none  &none
 &none        &none         &none           &msc SCRL_UP    &none            &none             &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &kp K_MUTE      &none      &none  &none
 &bootloader  &none         &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &none             &none            &mkp LCLK          &mkp MCLK       &mkp RCLK  &none  &bootloader
                                            &none           &mkp LCLK        &mkp RCLK         &mkp RCLK        &mkp LCLK
