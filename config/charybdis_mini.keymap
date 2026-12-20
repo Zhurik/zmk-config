@@ -43,8 +43,8 @@
         Base {
             bindings = <
 &kp TAB         &kp Q  &kp W  &kp E         &kp R        &lt 3 T             &kp Y        &kp U  &kp I      &kp O    &kp P      &kp BACKSPACE
-&new_caps       &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &kp APOS
-&kp LCTRL       &kp Z  &kp X  &mt LALT C    &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &lt 3 DELETE
+&new_caps       &kp A  &kp S  &kp D         &kp F        &kp G               &kp H        &kp J  &kp K      &kp L    &kp SEMI   &lt 3 APOS
+&kp LCTRL       &kp Z  &kp X  &mt LALT C    &kp V        &kp B               &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp DELETE
 &kp LEFT_WIN  &lt 4 SPACE  &new_caps          &lt 2 ENTER  &mo 1
             >;
         };
