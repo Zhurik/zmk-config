@@ -4,22 +4,15 @@
  * SPDX-License-Identifier: MIT
  */
 
-#include <input/processors.dtsi>
-#include "charybdis_mini.dtsi"
+#include "charybdis_mini_half.dtsi"
 
 &default_transform {
     col-offset = <6>;
 };
 
-&kscan0 {
-    col-gpios
-        = <&pro_micro 19 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 18 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 15 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 14 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 16 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 10 GPIO_ACTIVE_HIGH>
-        ;
+&trackball_split {
+    status = "okay";
+    device = <&trackball>;
 };
 
 // trackball bus
@@ -60,17 +53,5 @@
         rotate-90;
         invert-x;
         lift-height-3mm;
-    };
-};
-
-/ {
-    trackball_listener {
-        compatible = "zmk,input-listener";
-        device = <&trackball>;
-
-        scroll_mode {
-            layers = <3>;
-            input-processors = <&zip_xy_scaler 1 2>, <&zip_xy_to_scroll_mapper>, <&zip_scroll_scaler 1 16>;
-        };
     };
 };

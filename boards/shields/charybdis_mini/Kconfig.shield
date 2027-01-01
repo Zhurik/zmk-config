@@ -6,3 +6,6 @@ config SHIELD_CHARYBDIS_MINI_LEFT
 
 config SHIELD_CHARYBDIS_MINI_RIGHT
     def_bool $(shields_list_contains,charybdis_mini_right)
+
+config SHIELD_CHARYBDIS_MINI_DONGLE
+    def_bool $(shields_list_contains,charybdis_mini_dongle)

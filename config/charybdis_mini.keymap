@@ -41,6 +41,7 @@
         compatible = "zmk,keymap";
 
         Base {
+            display-name = "Base";
             bindings = <
 &kp TAB    &kp Q  &kp W  &kp E         &kp R        &lt 3 T        &kp Y        &kp U         &kp I      &kp O    &kp P      &kp BACKSPACE
 &new_caps  &kp A  &kp S  &kp D         &kp F        &kp G          &kp H        &kp J         &kp K      &kp L    &kp SEMI   &lt 3 APOS
@@ -50,6 +51,7 @@
         };
 
         Lower {
+            display-name = "Lower";
             bindings = <
 &kp GRAVE  &trans  &trans  &trans        &trans     &trans              &trans     &trans          &kp UP_ARROW    &trans           &kp MINUS         &kp EQUAL
 &new_caps  &trans  &trans  &trans        &trans     &trans              &trans     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
@@ -59,6 +61,7 @@
         };
 
         Raise {
+            display-name = "Raise";
             bindings = <
 &kp LS(GRAVE)  &kp NUMBER_1  &kp NUMBER_2  &kp N3         &kp NUMBER_4   &lt 3 N5       &kp NUMBER_6       &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BACKSPACE
 &new_caps      &kp LS(N5)    &kp LS(N6)    &kp LS(N7)     &kp LS(N8)     &none          &kp LS(BACKSLASH)  &none          &kp UP_ARROW  &none         &none         &none
@@ -68,6 +71,7 @@
         };
 
         Mouse {
+            display-name = "Mouse";
             bindings = <
 &none  &none  &none      &none      &none      &none          &none           &none      &none      &none      &none  &none
 &none  &none  &none      &mkp MCLK  &none      &none          &none           &none      &mkp MCLK  &none      &none  &none
@@ -77,6 +81,7 @@
         };
 
         Scroll {
+            display-name = "Scroll";
             bindings = <
 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_SEL 4     &mo 3          &none            &out OUT_TOG       &studio_unlock  &none      &none  &bt BT_CLR
 &none         &none         &none           &msc SCRL_UP    &none            &none          &kp C_VOLUME_UP  &kp C_VOLUME_DOWN  &kp K_MUTE      &none      &none  &mo 3
