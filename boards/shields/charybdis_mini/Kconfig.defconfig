@@ -1,7 +1,7 @@
 # Copyright (c) 2026
 # SPDX-License-Identifier: MIT
 
-if SHIELD_CHARYBDIS_MINI_RIGHT
+if SHIELD_CHARYBDIS_MINI_DONGLE
 
 config ZMK_KEYBOARD_NAME
     default "Charybdis Mini"
@@ -9,9 +9,19 @@ config ZMK_KEYBOARD_NAME
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+    default 2
+
+# Two halves and five host profiles.
+config BT_MAX_CONN
+    default 7
+
+config BT_MAX_PAIRED
+    default 7
+
 endif
 
-if SHIELD_CHARYBDIS_MINI_LEFT || SHIELD_CHARYBDIS_MINI_RIGHT
+if SHIELD_CHARYBDIS_MINI_LEFT || SHIELD_CHARYBDIS_MINI_RIGHT || SHIELD_CHARYBDIS_MINI_DONGLE
 
 config ZMK_SPLIT
     default y
