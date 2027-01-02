@@ -1,0 +1,25 @@
+#include <input/processors.dtsi>
+#include "charybdis_mini.dtsi"
+
+&trackball_split {
+    status = "okay";
+};
+
+/ {
+    kscan0: mock_kscan {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+
+    trackball_listener {
+        compatible = "zmk,input-listener";
+        device = <&trackball_split>;
+
+        scroll_mode {
+            layers = <3>;
+            input-processors = <&zip_xy_scaler 1 2>, <&zip_xy_to_scroll_mapper>, <&zip_scroll_scaler 1 16>;
+        };
+    };
+};
